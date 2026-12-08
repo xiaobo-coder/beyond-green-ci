@@ -1,0 +1,11 @@
+ERROR R07-unfilled-placeholder     calls.jsonl:3: unfilled template/placeholder "{tray_id}"
+ERROR R07-unfilled-placeholder     calls.jsonl:3: unfilled template/placeholder "{{tray_id}}"
+ERROR R07-unfilled-placeholder     calls.jsonl:6: unfilled template/placeholder "{book_id}"
+ERROR R07-unfilled-placeholder     calls.jsonl:6: unfilled template/placeholder "{{book_id}}"
+ERROR R07-unfilled-placeholder     calls.jsonl:9: unfilled template/placeholder "{exhibit_id}"
+      ... more R07-unfilled-placeholder findings (see --json)
+WARN  R01-max-tokens-cli           reviewer+gate sol: hosted CLI cannot set max_tokens: record stop_reason/finish per call and check truncation in the smoke (2026-11-26, 934 pre-check)
+WARN  R01-max-tokens-cli           reviewer+gate luna: hosted CLI cannot set max_tokens: record stop_reason/finish per call and check truncation in the smoke (2026-11-26, 934 pre-check)
+WARN  R01-max-tokens-cli           reviewer+gate terra: hosted CLI cannot set max_tokens: record stop_reason/finish per call and check truncation in the smoke (2026-11-26, 934 pre-check)
+WARN  R05-strict-with-reasoning    response_format: strict constrained decoding with a reasoning model can suppress its reasoning channel (916: reasoning_tokens = 0); check reasoning tokens in smoke test
+lint_run: 168 prompts, 126 errors, 4 warnings

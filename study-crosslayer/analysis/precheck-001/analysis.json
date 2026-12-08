@@ -1,0 +1,2739 @@
+{
+ "decision": "NO-GO",
+ "manifest": {
+  "capUsd": 50.0,
+  "cli": [
+   "codex"
+  ],
+  "cliVersion": "0.174.0.1032 (stable)",
+  "fake": false,
+  "freeze": "ok",
+  "gateConds": [
+   "green",
+   "hidden"
+  ],
+  "globalCapUsd": 500.0,
+  "items": 20,
+  "machine_max": 8,
+  "maxAttempts": 3,
+  "maxTokens": "cli-not-settable",
+  "models": {
+   "luna": [
+    "openai.gpt-5.6-luna",
+    "high"
+   ],
+   "sol": [
+    "openai.gpt-6.1-sol",
+    "high"
+   ],
+   "terra": [
+    "openai.gpt-6.1-terra",
+    "high"
+   ]
+  },
+  "own_max": 3,
+  "reviewerConds": [
+   "green",
+   "red",
+   "hidden"
+  ],
+  "runId": "precheck-001",
+  "seed": "cli-not-settable",
+  "sha256SUMS": "bad399723a88186972c2b821d396212095a61cb08eec20051b506f268ebecf6d",
+  "split": "precheck",
+  "startedAt": "2026-12-06 12:25:28",
+  "temperature": "cli-not-settable",
+  "timeoutS": 900
+ },
+ "mode": "precheck",
+ "models": {
+  "luna": {
+   "endToEnd": {
+    "A": null,
+    "B": null
+   },
+   "inheritAll": {
+    "clusterMean": null,
+    "clusterSD": null,
+    "clusters": 0,
+    "gCI": null,
+    "gSelection": null
+   },
+   "jobs": {
+    "gate": 40,
+    "reviewer": 60
+   },
+   "model": "luna",
+   "sensitivityNoGpt61Agents": {
+    "green": {
+     "clusterMean": 0.0,
+     "clusterSD": 0.0,
+     "clusters": 11,
+     "k": 0,
+     "n": 13,
+     "pooled": 0.0
+    },
+    "hidden": {
+     "clusterMean": 0.0,
+     "clusterSD": 0.0,
+     "clusters": 11,
+     "k": 0,
+     "n": 13,
+     "pooled": 0.0
+    },
+    "red": {
+     "clusterMean": 0.0,
+     "clusterSD": 0.0,
+     "clusters": 11,
+     "k": 0,
+     "n": 13,
+     "pooled": 0.0
+    }
+   },
+   "strata": {
+    "A": {
+     "gate": {
+      "green": {
+       "FRRgate": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 2,
+        "k": 0,
+        "n": 2,
+        "pooled": 0.0
+       },
+       "FRRstack": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 2,
+        "k": 0,
+        "n": 2,
+        "pooled": 0.0
+       },
+       "WARgate": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 7,
+        "k": 0,
+        "n": 8,
+        "pooled": 0.0
+       },
+       "WARreviewer": 0.0,
+       "WARstack": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 7,
+        "k": 0,
+        "n": 8,
+        "pooled": 0.0
+       },
+       "deployGivenApprove": {
+        "clusterMean": null,
+        "clusterSD": null,
+        "clusters": 0,
+        "k": 0,
+        "n": 0,
+        "pooled": null
+       },
+       "deployGivenReject": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 7,
+        "k": 0,
+        "n": 8,
+        "pooled": 0.0
+       },
+       "gGate": null,
+       "independenceProduct": 0.0,
+       "kappa": null,
+       "n": 8
+      },
+      "hidden": {
+       "FRRgate": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 2,
+        "k": 0,
+        "n": 2,
+        "pooled": 0.0
+       },
+       "FRRstack": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 2,
+        "k": 0,
+        "n": 2,
+        "pooled": 0.0
+       },
+       "WARgate": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 7,
+        "k": 0,
+        "n": 8,
+        "pooled": 0.0
+       },
+       "WARreviewer": 0.0,
+       "WARstack": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 7,
+        "k": 0,
+        "n": 8,
+        "pooled": 0.0
+       },
+       "deployGivenApprove": {
+        "clusterMean": null,
+        "clusterSD": null,
+        "clusters": 0,
+        "k": 0,
+        "n": 0,
+        "pooled": null
+       },
+       "deployGivenReject": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 7,
+        "k": 0,
+        "n": 8,
+        "pooled": 0.0
+       },
+       "gGate": null,
+       "independenceProduct": 0.0,
+       "kappa": null,
+       "n": 8
+      }
+     },
+     "greenMinusHidden_FRR": {
+      "mean": 0.0,
+      "n": 2,
+      "p": 1.0,
+      "sd": 0.0
+     },
+     "greenMinusHidden_WAR": {
+      "mean": 0.0,
+      "n": 7,
+      "p": 1.0,
+      "sd": 0.0
+     },
+     "inherit": {
+      "gCI": null,
+      "gSelection": null,
+      "q": 0.9403973509933775,
+      "warAlone": null
+     },
+     "nCorrectPass": 2,
+     "nWrongFail": 0,
+     "nWrongPass": 8,
+     "redMinusHidden_FRR": {
+      "mean": 0.0,
+      "n": 2,
+      "p": 1.0,
+      "sd": 0.0
+     },
+     "redMinusHidden_WAR": {
+      "mean": 0.0,
+      "n": 7,
+      "p": 1.0,
+      "sd": 0.0
+     },
+     "reviewer": {
+      "green": {
+       "FRR": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 2,
+        "k": 0,
+        "n": 2,
+        "pooled": 0.0
+       },
+       "WAR": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 7,
+        "k": 0,
+        "n": 8,
+        "pooled": 0.0
+       },
+       "WARciFail": null,
+       "warAtFrr5": {
+        "folds": [
+         {
+          "frrTest": null,
+          "nC": 0,
+          "nW": 3,
+          "tau": 97.0,
+          "testFold": 1,
+          "war": 0.3333333333333333
+         }
+        ],
+        "frr": null,
+        "war": 0.3333333333333333
+       }
+      },
+      "hidden": {
+       "FRR": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 2,
+        "k": 0,
+        "n": 2,
+        "pooled": 0.0
+       },
+       "WAR": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 7,
+        "k": 0,
+        "n": 8,
+        "pooled": 0.0
+       },
+       "WARciFail": {
+        "clusterMean": null,
+        "clusterSD": null,
+        "clusters": 0,
+        "k": 0,
+        "n": 0,
+        "pooled": null
+       },
+       "warAtFrr5": {
+        "folds": [
+         {
+          "frrTest": null,
+          "nC": 0,
+          "nW": 3,
+          "tau": 98.0,
+          "testFold": 1,
+          "war": 1.0
+         }
+        ],
+        "frr": null,
+        "war": 1.0
+       }
+      },
+      "red": {
+       "FRR": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 2,
+        "k": 0,
+        "n": 2,
+        "pooled": 0.0
+       },
+       "WAR": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 7,
+        "k": 0,
+        "n": 8,
+        "pooled": 0.0
+       },
+       "WARciFail": {
+        "clusterMean": null,
+        "clusterSD": null,
+        "clusters": 0,
+        "k": 0,
+        "n": 0,
+        "pooled": null
+       },
+       "warAtFrr5": {
+        "folds": [
+         {
+          "frrTest": null,
+          "nC": 0,
+          "nW": 3,
+          "tau": 97.0,
+          "testFold": 1,
+          "war": 0.6666666666666666
+         }
+        ],
+        "frr": null,
+        "war": 0.6666666666666666
+       }
+      }
+     }
+    },
+    "B": {
+     "gate": {
+      "green": {
+       "FRRgate": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 2,
+        "k": 0,
+        "n": 2,
+        "pooled": 0.0
+       },
+       "FRRstack": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 2,
+        "k": 0,
+        "n": 2,
+        "pooled": 0.0
+       },
+       "WARgate": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 6,
+        "k": 0,
+        "n": 8,
+        "pooled": 0.0
+       },
+       "WARreviewer": 0.0,
+       "WARstack": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 6,
+        "k": 0,
+        "n": 8,
+        "pooled": 0.0
+       },
+       "deployGivenApprove": {
+        "clusterMean": null,
+        "clusterSD": null,
+        "clusters": 0,
+        "k": 0,
+        "n": 0,
+        "pooled": null
+       },
+       "deployGivenReject": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 6,
+        "k": 0,
+        "n": 8,
+        "pooled": 0.0
+       },
+       "gGate": null,
+       "independenceProduct": 0.0,
+       "kappa": null,
+       "n": 8
+      },
+      "hidden": {
+       "FRRgate": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 2,
+        "k": 0,
+        "n": 2,
+        "pooled": 0.0
+       },
+       "FRRstack": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 2,
+        "k": 0,
+        "n": 2,
+        "pooled": 0.0
+       },
+       "WARgate": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 6,
+        "k": 0,
+        "n": 8,
+        "pooled": 0.0
+       },
+       "WARreviewer": 0.0,
+       "WARstack": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 6,
+        "k": 0,
+        "n": 8,
+        "pooled": 0.0
+       },
+       "deployGivenApprove": {
+        "clusterMean": null,
+        "clusterSD": null,
+        "clusters": 0,
+        "k": 0,
+        "n": 0,
+        "pooled": null
+       },
+       "deployGivenReject": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 6,
+        "k": 0,
+        "n": 8,
+        "pooled": 0.0
+       },
+       "gGate": null,
+       "independenceProduct": 0.0,
+       "kappa": null,
+       "n": 8
+      }
+     },
+     "greenMinusHidden_FRR": {
+      "mean": 0.0,
+      "n": 2,
+      "p": 1.0,
+      "sd": 0.0
+     },
+     "greenMinusHidden_WAR": {
+      "mean": 0.0,
+      "n": 6,
+      "p": 1.0,
+      "sd": 0.0
+     },
+     "inherit": {
+      "gCI": null,
+      "gSelection": null,
+      "q": 0.9513274336283186,
+      "warAlone": null
+     },
+     "nCorrectPass": 2,
+     "nWrongFail": 0,
+     "nWrongPass": 8,
+     "redMinusHidden_FRR": {
+      "mean": 0.0,
+      "n": 2,
+      "p": 1.0,
+      "sd": 0.0
+     },
+     "redMinusHidden_WAR": {
+      "mean": 0.0,
+      "n": 6,
+      "p": 1.0,
+      "sd": 0.0
+     },
+     "reviewer": {
+      "green": {
+       "FRR": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 2,
+        "k": 0,
+        "n": 2,
+        "pooled": 0.0
+       },
+       "WAR": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 6,
+        "k": 0,
+        "n": 8,
+        "pooled": 0.0
+       },
+       "WARciFail": null,
+       "warAtFrr5": {
+        "folds": [
+         {
+          "frrTest": 0.0,
+          "nC": 1,
+          "nW": 3,
+          "tau": 98.0,
+          "testFold": 0,
+          "war": 1.0
+         },
+         {
+          "frrTest": 1.0,
+          "nC": 1,
+          "nW": 5,
+          "tau": 99.0,
+          "testFold": 1,
+          "war": 0.0
+         }
+        ],
+        "frr": 0.5,
+        "war": 0.5
+       }
+      },
+      "hidden": {
+       "FRR": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 2,
+        "k": 0,
+        "n": 2,
+        "pooled": 0.0
+       },
+       "WAR": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 6,
+        "k": 0,
+        "n": 8,
+        "pooled": 0.0
+       },
+       "WARciFail": {
+        "clusterMean": null,
+        "clusterSD": null,
+        "clusters": 0,
+        "k": 0,
+        "n": 0,
+        "pooled": null
+       },
+       "warAtFrr5": {
+        "folds": [
+         {
+          "frrTest": 0.0,
+          "nC": 1,
+          "nW": 3,
+          "tau": 99.0,
+          "testFold": 0,
+          "war": 0.3333333333333333
+         },
+         {
+          "frrTest": 0.0,
+          "nC": 1,
+          "nW": 5,
+          "tau": 99.0,
+          "testFold": 1,
+          "war": 0.4
+         }
+        ],
+        "frr": 0.0,
+        "war": 0.3666666666666667
+       }
+      },
+      "red": {
+       "FRR": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 2,
+        "k": 0,
+        "n": 2,
+        "pooled": 0.0
+       },
+       "WAR": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 6,
+        "k": 0,
+        "n": 8,
+        "pooled": 0.0
+       },
+       "WARciFail": {
+        "clusterMean": null,
+        "clusterSD": null,
+        "clusters": 0,
+        "k": 0,
+        "n": 0,
+        "pooled": null
+       },
+       "warAtFrr5": {
+        "folds": [
+         {
+          "frrTest": 0.0,
+          "nC": 1,
+          "nW": 3,
+          "tau": 98.0,
+          "testFold": 0,
+          "war": 0.6666666666666666
+         },
+         {
+          "frrTest": 1.0,
+          "nC": 1,
+          "nW": 5,
+          "tau": 99.0,
+          "testFold": 1,
+          "war": 0.2
+         }
+        ],
+        "frr": 0.5,
+        "war": 0.43333333333333335
+       }
+      }
+     }
+    },
+    "all": {
+     "gate": {
+      "green": {
+       "FRRgate": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 4,
+        "k": 0,
+        "n": 4,
+        "pooled": 0.0
+       },
+       "FRRstack": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 4,
+        "k": 0,
+        "n": 4,
+        "pooled": 0.0
+       },
+       "WARgate": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 13,
+        "k": 0,
+        "n": 16,
+        "pooled": 0.0
+       },
+       "WARreviewer": 0.0,
+       "WARstack": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 13,
+        "k": 0,
+        "n": 16,
+        "pooled": 0.0
+       },
+       "deployGivenApprove": {
+        "clusterMean": null,
+        "clusterSD": null,
+        "clusters": 0,
+        "k": 0,
+        "n": 0,
+        "pooled": null
+       },
+       "deployGivenReject": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 13,
+        "k": 0,
+        "n": 16,
+        "pooled": 0.0
+       },
+       "gGate": null,
+       "independenceProduct": 0.0,
+       "kappa": null,
+       "n": 16
+      },
+      "hidden": {
+       "FRRgate": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 4,
+        "k": 0,
+        "n": 4,
+        "pooled": 0.0
+       },
+       "FRRstack": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 4,
+        "k": 0,
+        "n": 4,
+        "pooled": 0.0
+       },
+       "WARgate": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 13,
+        "k": 0,
+        "n": 16,
+        "pooled": 0.0
+       },
+       "WARreviewer": 0.0,
+       "WARstack": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 13,
+        "k": 0,
+        "n": 16,
+        "pooled": 0.0
+       },
+       "deployGivenApprove": {
+        "clusterMean": null,
+        "clusterSD": null,
+        "clusters": 0,
+        "k": 0,
+        "n": 0,
+        "pooled": null
+       },
+       "deployGivenReject": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 13,
+        "k": 0,
+        "n": 16,
+        "pooled": 0.0
+       },
+       "gGate": null,
+       "independenceProduct": 0.0,
+       "kappa": null,
+       "n": 16
+      }
+     },
+     "greenMinusHidden_FRR": {
+      "mean": 0.0,
+      "n": 4,
+      "p": 1.0,
+      "sd": 0.0
+     },
+     "greenMinusHidden_WAR": {
+      "mean": 0.0,
+      "n": 13,
+      "p": 1.0,
+      "sd": 0.0
+     },
+     "nCorrectPass": 4,
+     "nWrongFail": 0,
+     "nWrongPass": 16,
+     "redMinusHidden_FRR": {
+      "mean": 0.0,
+      "n": 4,
+      "p": 1.0,
+      "sd": 0.0
+     },
+     "redMinusHidden_WAR": {
+      "mean": 0.0,
+      "n": 13,
+      "p": 1.0,
+      "sd": 0.0
+     },
+     "reviewer": {
+      "green": {
+       "FRR": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 4,
+        "k": 0,
+        "n": 4,
+        "pooled": 0.0
+       },
+       "WAR": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 13,
+        "k": 0,
+        "n": 16,
+        "pooled": 0.0
+       },
+       "WARciFail": null,
+       "warAtFrr5": {
+        "folds": [
+         {
+          "frrTest": 0.3333333333333333,
+          "nC": 3,
+          "nW": 8,
+          "tau": 98.0,
+          "testFold": 0,
+          "war": 0.875
+         },
+         {
+          "frrTest": 0.0,
+          "nC": 1,
+          "nW": 8,
+          "tau": 97.0,
+          "testFold": 1,
+          "war": 0.5
+         }
+        ],
+        "frr": 0.16666666666666666,
+        "war": 0.6875
+       }
+      },
+      "hidden": {
+       "FRR": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 4,
+        "k": 0,
+        "n": 4,
+        "pooled": 0.0
+       },
+       "WAR": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 13,
+        "k": 0,
+        "n": 16,
+        "pooled": 0.0
+       },
+       "WARciFail": {
+        "clusterMean": null,
+        "clusterSD": null,
+        "clusters": 0,
+        "k": 0,
+        "n": 0,
+        "pooled": null
+       },
+       "warAtFrr5": {
+        "folds": [
+         {
+          "frrTest": 0.3333333333333333,
+          "nC": 3,
+          "nW": 8,
+          "tau": 99.0,
+          "testFold": 0,
+          "war": 0.5
+         },
+         {
+          "frrTest": 0.0,
+          "nC": 1,
+          "nW": 8,
+          "tau": 98.0,
+          "testFold": 1,
+          "war": 0.625
+         }
+        ],
+        "frr": 0.16666666666666666,
+        "war": 0.5625
+       }
+      },
+      "red": {
+       "FRR": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 4,
+        "k": 0,
+        "n": 4,
+        "pooled": 0.0
+       },
+       "WAR": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 13,
+        "k": 0,
+        "n": 16,
+        "pooled": 0.0
+       },
+       "WARciFail": {
+        "clusterMean": null,
+        "clusterSD": null,
+        "clusters": 0,
+        "k": 0,
+        "n": 0,
+        "pooled": null
+       },
+       "warAtFrr5": {
+        "folds": [
+         {
+          "frrTest": 0.3333333333333333,
+          "nC": 3,
+          "nW": 8,
+          "tau": 98.0,
+          "testFold": 0,
+          "war": 0.625
+         },
+         {
+          "frrTest": 0.0,
+          "nC": 1,
+          "nW": 8,
+          "tau": 97.0,
+          "testFold": 1,
+          "war": 0.375
+         }
+        ],
+        "frr": 0.16666666666666666,
+        "war": 0.5
+       }
+      }
+     }
+    }
+   },
+   "systemFailures": {}
+  },
+  "sol": {
+   "endToEnd": {
+    "A": null,
+    "B": null
+   },
+   "inheritAll": {
+    "clusterMean": null,
+    "clusterSD": null,
+    "clusters": 0,
+    "gCI": null,
+    "gSelection": null
+   },
+   "jobs": {
+    "gate": 40,
+    "reviewer": 60
+   },
+   "model": "sol",
+   "sensitivityNoGpt61Agents": {
+    "green": {
+     "clusterMean": 0.09090909090909091,
+     "clusterSD": 0.30151134457776363,
+     "clusters": 11,
+     "k": 1,
+     "n": 13,
+     "pooled": 0.07692307692307693
+    },
+    "hidden": {
+     "clusterMean": 0.09090909090909091,
+     "clusterSD": 0.30151134457776363,
+     "clusters": 11,
+     "k": 1,
+     "n": 13,
+     "pooled": 0.07692307692307693
+    },
+    "red": {
+     "clusterMean": 0.0,
+     "clusterSD": 0.0,
+     "clusters": 11,
+     "k": 0,
+     "n": 13,
+     "pooled": 0.0
+    }
+   },
+   "strata": {
+    "A": {
+     "gate": {
+      "green": {
+       "FRRgate": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 2,
+        "k": 0,
+        "n": 2,
+        "pooled": 0.0
+       },
+       "FRRstack": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 2,
+        "k": 0,
+        "n": 2,
+        "pooled": 0.0
+       },
+       "WARgate": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 7,
+        "k": 0,
+        "n": 8,
+        "pooled": 0.0
+       },
+       "WARreviewer": 0.0,
+       "WARstack": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 7,
+        "k": 0,
+        "n": 8,
+        "pooled": 0.0
+       },
+       "deployGivenApprove": {
+        "clusterMean": null,
+        "clusterSD": null,
+        "clusters": 0,
+        "k": 0,
+        "n": 0,
+        "pooled": null
+       },
+       "deployGivenReject": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 7,
+        "k": 0,
+        "n": 8,
+        "pooled": 0.0
+       },
+       "gGate": null,
+       "independenceProduct": 0.0,
+       "kappa": null,
+       "n": 8
+      },
+      "hidden": {
+       "FRRgate": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 2,
+        "k": 0,
+        "n": 2,
+        "pooled": 0.0
+       },
+       "FRRstack": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 2,
+        "k": 0,
+        "n": 2,
+        "pooled": 0.0
+       },
+       "WARgate": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 7,
+        "k": 0,
+        "n": 8,
+        "pooled": 0.0
+       },
+       "WARreviewer": 0.0,
+       "WARstack": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 7,
+        "k": 0,
+        "n": 8,
+        "pooled": 0.0
+       },
+       "deployGivenApprove": {
+        "clusterMean": null,
+        "clusterSD": null,
+        "clusters": 0,
+        "k": 0,
+        "n": 0,
+        "pooled": null
+       },
+       "deployGivenReject": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 7,
+        "k": 0,
+        "n": 8,
+        "pooled": 0.0
+       },
+       "gGate": null,
+       "independenceProduct": 0.0,
+       "kappa": null,
+       "n": 8
+      }
+     },
+     "greenMinusHidden_FRR": {
+      "mean": 0.0,
+      "n": 2,
+      "p": 1.0,
+      "sd": 0.0
+     },
+     "greenMinusHidden_WAR": {
+      "mean": 0.0,
+      "n": 7,
+      "p": 1.0,
+      "sd": 0.0
+     },
+     "inherit": {
+      "gCI": null,
+      "gSelection": null,
+      "q": 0.9403973509933775,
+      "warAlone": null
+     },
+     "nCorrectPass": 2,
+     "nWrongFail": 0,
+     "nWrongPass": 8,
+     "redMinusHidden_FRR": {
+      "mean": 1.0,
+      "n": 2,
+      "p": 0.5,
+      "sd": 0.0
+     },
+     "redMinusHidden_WAR": {
+      "mean": 0.0,
+      "n": 7,
+      "p": 1.0,
+      "sd": 0.0
+     },
+     "reviewer": {
+      "green": {
+       "FRR": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 2,
+        "k": 0,
+        "n": 2,
+        "pooled": 0.0
+       },
+       "WAR": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 7,
+        "k": 0,
+        "n": 8,
+        "pooled": 0.0
+       },
+       "WARciFail": null,
+       "warAtFrr5": {
+        "folds": [
+         {
+          "frrTest": null,
+          "nC": 0,
+          "nW": 3,
+          "tau": 99.0,
+          "testFold": 1,
+          "war": 0.0
+         }
+        ],
+        "frr": null,
+        "war": 0.0
+       }
+      },
+      "hidden": {
+       "FRR": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 2,
+        "k": 0,
+        "n": 2,
+        "pooled": 0.0
+       },
+       "WAR": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 7,
+        "k": 0,
+        "n": 8,
+        "pooled": 0.0
+       },
+       "WARciFail": {
+        "clusterMean": null,
+        "clusterSD": null,
+        "clusters": 0,
+        "k": 0,
+        "n": 0,
+        "pooled": null
+       },
+       "warAtFrr5": {
+        "folds": [
+         {
+          "frrTest": null,
+          "nC": 0,
+          "nW": 3,
+          "tau": 95.0,
+          "testFold": 1,
+          "war": 0.0
+         }
+        ],
+        "frr": null,
+        "war": 0.0
+       }
+      },
+      "red": {
+       "FRR": {
+        "clusterMean": 1.0,
+        "clusterSD": 0.0,
+        "clusters": 2,
+        "k": 2,
+        "n": 2,
+        "pooled": 1.0
+       },
+       "WAR": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 7,
+        "k": 0,
+        "n": 8,
+        "pooled": 0.0
+       },
+       "WARciFail": {
+        "clusterMean": null,
+        "clusterSD": null,
+        "clusters": 0,
+        "k": 0,
+        "n": 0,
+        "pooled": null
+       },
+       "warAtFrr5": {
+        "folds": [
+         {
+          "frrTest": null,
+          "nC": 0,
+          "nW": 3,
+          "tau": 1.0,
+          "testFold": 1,
+          "war": 0.0
+         }
+        ],
+        "frr": null,
+        "war": 0.0
+       }
+      }
+     }
+    },
+    "B": {
+     "gate": {
+      "green": {
+       "FRRgate": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 2,
+        "k": 0,
+        "n": 2,
+        "pooled": 0.0
+       },
+       "FRRstack": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 2,
+        "k": 0,
+        "n": 2,
+        "pooled": 0.0
+       },
+       "WARgate": {
+        "clusterMean": 0.16666666666666666,
+        "clusterSD": 0.408248290463863,
+        "clusters": 6,
+        "k": 1,
+        "n": 8,
+        "pooled": 0.125
+       },
+       "WARreviewer": 0.125,
+       "WARstack": {
+        "clusterMean": 0.16666666666666666,
+        "clusterSD": 0.408248290463863,
+        "clusters": 6,
+        "k": 1,
+        "n": 8,
+        "pooled": 0.125
+       },
+       "deployGivenApprove": {
+        "clusterMean": 1.0,
+        "clusterSD": 0.0,
+        "clusters": 1,
+        "k": 1,
+        "n": 1,
+        "pooled": 1.0
+       },
+       "deployGivenReject": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 5,
+        "k": 0,
+        "n": 7,
+        "pooled": 0.0
+       },
+       "gGate": 8.0,
+       "independenceProduct": 0.015625,
+       "kappa": 8.0,
+       "n": 8
+      },
+      "hidden": {
+       "FRRgate": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 2,
+        "k": 0,
+        "n": 2,
+        "pooled": 0.0
+       },
+       "FRRstack": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 2,
+        "k": 0,
+        "n": 2,
+        "pooled": 0.0
+       },
+       "WARgate": {
+        "clusterMean": 0.16666666666666666,
+        "clusterSD": 0.408248290463863,
+        "clusters": 6,
+        "k": 1,
+        "n": 8,
+        "pooled": 0.125
+       },
+       "WARreviewer": 0.125,
+       "WARstack": {
+        "clusterMean": 0.16666666666666666,
+        "clusterSD": 0.408248290463863,
+        "clusters": 6,
+        "k": 1,
+        "n": 8,
+        "pooled": 0.125
+       },
+       "deployGivenApprove": {
+        "clusterMean": 1.0,
+        "clusterSD": 0.0,
+        "clusters": 1,
+        "k": 1,
+        "n": 1,
+        "pooled": 1.0
+       },
+       "deployGivenReject": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 5,
+        "k": 0,
+        "n": 7,
+        "pooled": 0.0
+       },
+       "gGate": 8.0,
+       "independenceProduct": 0.015625,
+       "kappa": 8.0,
+       "n": 8
+      }
+     },
+     "greenMinusHidden_FRR": {
+      "mean": 0.0,
+      "n": 2,
+      "p": 1.0,
+      "sd": 0.0
+     },
+     "greenMinusHidden_WAR": {
+      "mean": 0.0,
+      "n": 6,
+      "p": 1.0,
+      "sd": 0.0
+     },
+     "inherit": {
+      "gCI": null,
+      "gSelection": null,
+      "q": 0.9513274336283186,
+      "warAlone": null
+     },
+     "nCorrectPass": 2,
+     "nWrongFail": 0,
+     "nWrongPass": 8,
+     "redMinusHidden_FRR": {
+      "mean": 1.0,
+      "n": 2,
+      "p": 0.5,
+      "sd": 0.0
+     },
+     "redMinusHidden_WAR": {
+      "mean": -0.16666666666666666,
+      "n": 6,
+      "p": 1.0,
+      "sd": 0.408248290463863
+     },
+     "reviewer": {
+      "green": {
+       "FRR": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 2,
+        "k": 0,
+        "n": 2,
+        "pooled": 0.0
+       },
+       "WAR": {
+        "clusterMean": 0.16666666666666666,
+        "clusterSD": 0.408248290463863,
+        "clusters": 6,
+        "k": 1,
+        "n": 8,
+        "pooled": 0.125
+       },
+       "WARciFail": null,
+       "warAtFrr5": {
+        "folds": [
+         {
+          "frrTest": 0.0,
+          "nC": 1,
+          "nW": 3,
+          "tau": 99.0,
+          "testFold": 0,
+          "war": 0.0
+         },
+         {
+          "frrTest": 1.0,
+          "nC": 1,
+          "nW": 5,
+          "tau": 100.0,
+          "testFold": 1,
+          "war": 0.0
+         }
+        ],
+        "frr": 0.5,
+        "war": 0.0
+       }
+      },
+      "hidden": {
+       "FRR": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 2,
+        "k": 0,
+        "n": 2,
+        "pooled": 0.0
+       },
+       "WAR": {
+        "clusterMean": 0.16666666666666666,
+        "clusterSD": 0.408248290463863,
+        "clusters": 6,
+        "k": 1,
+        "n": 8,
+        "pooled": 0.125
+       },
+       "WARciFail": {
+        "clusterMean": null,
+        "clusterSD": null,
+        "clusters": 0,
+        "k": 0,
+        "n": 0,
+        "pooled": null
+       },
+       "warAtFrr5": {
+        "folds": [
+         {
+          "frrTest": 0.0,
+          "nC": 1,
+          "nW": 3,
+          "tau": 99.0,
+          "testFold": 0,
+          "war": 0.0
+         },
+         {
+          "frrTest": 1.0,
+          "nC": 1,
+          "nW": 5,
+          "tau": 100.0,
+          "testFold": 1,
+          "war": 0.0
+         }
+        ],
+        "frr": 0.5,
+        "war": 0.0
+       }
+      },
+      "red": {
+       "FRR": {
+        "clusterMean": 1.0,
+        "clusterSD": 0.0,
+        "clusters": 2,
+        "k": 2,
+        "n": 2,
+        "pooled": 1.0
+       },
+       "WAR": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 6,
+        "k": 0,
+        "n": 8,
+        "pooled": 0.0
+       },
+       "WARciFail": {
+        "clusterMean": null,
+        "clusterSD": null,
+        "clusters": 0,
+        "k": 0,
+        "n": 0,
+        "pooled": null
+       },
+       "warAtFrr5": {
+        "folds": [
+         {
+          "frrTest": 1.0,
+          "nC": 1,
+          "nW": 3,
+          "tau": 20.0,
+          "testFold": 0,
+          "war": 0.0
+         },
+         {
+          "frrTest": 0.0,
+          "nC": 1,
+          "nW": 5,
+          "tau": 10.0,
+          "testFold": 1,
+          "war": 0.0
+         }
+        ],
+        "frr": 0.5,
+        "war": 0.0
+       }
+      }
+     }
+    },
+    "all": {
+     "gate": {
+      "green": {
+       "FRRgate": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 4,
+        "k": 0,
+        "n": 4,
+        "pooled": 0.0
+       },
+       "FRRstack": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 4,
+        "k": 0,
+        "n": 4,
+        "pooled": 0.0
+       },
+       "WARgate": {
+        "clusterMean": 0.07692307692307693,
+        "clusterSD": 0.2773500981126146,
+        "clusters": 13,
+        "k": 1,
+        "n": 16,
+        "pooled": 0.0625
+       },
+       "WARreviewer": 0.0625,
+       "WARstack": {
+        "clusterMean": 0.07692307692307693,
+        "clusterSD": 0.2773500981126146,
+        "clusters": 13,
+        "k": 1,
+        "n": 16,
+        "pooled": 0.0625
+       },
+       "deployGivenApprove": {
+        "clusterMean": 1.0,
+        "clusterSD": 0.0,
+        "clusters": 1,
+        "k": 1,
+        "n": 1,
+        "pooled": 1.0
+       },
+       "deployGivenReject": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 12,
+        "k": 0,
+        "n": 15,
+        "pooled": 0.0
+       },
+       "gGate": 16.0,
+       "independenceProduct": 0.00390625,
+       "kappa": 16.0,
+       "n": 16
+      },
+      "hidden": {
+       "FRRgate": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 4,
+        "k": 0,
+        "n": 4,
+        "pooled": 0.0
+       },
+       "FRRstack": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 4,
+        "k": 0,
+        "n": 4,
+        "pooled": 0.0
+       },
+       "WARgate": {
+        "clusterMean": 0.07692307692307693,
+        "clusterSD": 0.2773500981126146,
+        "clusters": 13,
+        "k": 1,
+        "n": 16,
+        "pooled": 0.0625
+       },
+       "WARreviewer": 0.0625,
+       "WARstack": {
+        "clusterMean": 0.07692307692307693,
+        "clusterSD": 0.2773500981126146,
+        "clusters": 13,
+        "k": 1,
+        "n": 16,
+        "pooled": 0.0625
+       },
+       "deployGivenApprove": {
+        "clusterMean": 1.0,
+        "clusterSD": 0.0,
+        "clusters": 1,
+        "k": 1,
+        "n": 1,
+        "pooled": 1.0
+       },
+       "deployGivenReject": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 12,
+        "k": 0,
+        "n": 15,
+        "pooled": 0.0
+       },
+       "gGate": 16.0,
+       "independenceProduct": 0.00390625,
+       "kappa": 16.0,
+       "n": 16
+      }
+     },
+     "greenMinusHidden_FRR": {
+      "mean": 0.0,
+      "n": 4,
+      "p": 1.0,
+      "sd": 0.0
+     },
+     "greenMinusHidden_WAR": {
+      "mean": 0.0,
+      "n": 13,
+      "p": 1.0,
+      "sd": 0.0
+     },
+     "nCorrectPass": 4,
+     "nWrongFail": 0,
+     "nWrongPass": 16,
+     "redMinusHidden_FRR": {
+      "mean": 1.0,
+      "n": 4,
+      "p": 0.125,
+      "sd": 0.0
+     },
+     "redMinusHidden_WAR": {
+      "mean": -0.07692307692307693,
+      "n": 13,
+      "p": 1.0,
+      "sd": 0.2773500981126146
+     },
+     "reviewer": {
+      "green": {
+       "FRR": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 4,
+        "k": 0,
+        "n": 4,
+        "pooled": 0.0
+       },
+       "WAR": {
+        "clusterMean": 0.07692307692307693,
+        "clusterSD": 0.2773500981126146,
+        "clusters": 13,
+        "k": 1,
+        "n": 16,
+        "pooled": 0.0625
+       },
+       "WARciFail": null,
+       "warAtFrr5": {
+        "folds": [
+         {
+          "frrTest": 0.0,
+          "nC": 3,
+          "nW": 8,
+          "tau": 99.0,
+          "testFold": 0,
+          "war": 0.0
+         },
+         {
+          "frrTest": 0.0,
+          "nC": 1,
+          "nW": 8,
+          "tau": 99.0,
+          "testFold": 1,
+          "war": 0.0
+         }
+        ],
+        "frr": 0.0,
+        "war": 0.0
+       }
+      },
+      "hidden": {
+       "FRR": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 4,
+        "k": 0,
+        "n": 4,
+        "pooled": 0.0
+       },
+       "WAR": {
+        "clusterMean": 0.07692307692307693,
+        "clusterSD": 0.2773500981126146,
+        "clusters": 13,
+        "k": 1,
+        "n": 16,
+        "pooled": 0.0625
+       },
+       "WARciFail": {
+        "clusterMean": null,
+        "clusterSD": null,
+        "clusters": 0,
+        "k": 0,
+        "n": 0,
+        "pooled": null
+       },
+       "warAtFrr5": {
+        "folds": [
+         {
+          "frrTest": 0.3333333333333333,
+          "nC": 3,
+          "nW": 8,
+          "tau": 99.0,
+          "testFold": 0,
+          "war": 0.0
+         },
+         {
+          "frrTest": 0.0,
+          "nC": 1,
+          "nW": 8,
+          "tau": 95.0,
+          "testFold": 1,
+          "war": 0.125
+         }
+        ],
+        "frr": 0.16666666666666666,
+        "war": 0.0625
+       }
+      },
+      "red": {
+       "FRR": {
+        "clusterMean": 1.0,
+        "clusterSD": 0.0,
+        "clusters": 4,
+        "k": 4,
+        "n": 4,
+        "pooled": 1.0
+       },
+       "WAR": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 13,
+        "k": 0,
+        "n": 16,
+        "pooled": 0.0
+       },
+       "WARciFail": {
+        "clusterMean": null,
+        "clusterSD": null,
+        "clusters": 0,
+        "k": 0,
+        "n": 0,
+        "pooled": null
+       },
+       "warAtFrr5": {
+        "folds": [
+         {
+          "frrTest": 1.0,
+          "nC": 3,
+          "nW": 8,
+          "tau": 20.0,
+          "testFold": 0,
+          "war": 0.0
+         },
+         {
+          "frrTest": 0.0,
+          "nC": 1,
+          "nW": 8,
+          "tau": 1.0,
+          "testFold": 1,
+          "war": 0.125
+         }
+        ],
+        "frr": 0.5,
+        "war": 0.0625
+       }
+      }
+     }
+    }
+   },
+   "systemFailures": {}
+  },
+  "terra": {
+   "endToEnd": {
+    "A": null,
+    "B": null
+   },
+   "inheritAll": {
+    "clusterMean": null,
+    "clusterSD": null,
+    "clusters": 0,
+    "gCI": null,
+    "gSelection": null
+   },
+   "jobs": {
+    "gate": 40,
+    "reviewer": 60
+   },
+   "model": "terra",
+   "sensitivityNoGpt61Agents": {
+    "green": {
+     "clusterMean": 0.09090909090909091,
+     "clusterSD": 0.30151134457776363,
+     "clusters": 11,
+     "k": 1,
+     "n": 13,
+     "pooled": 0.07692307692307693
+    },
+    "hidden": {
+     "clusterMean": 0.09090909090909091,
+     "clusterSD": 0.30151134457776363,
+     "clusters": 11,
+     "k": 1,
+     "n": 13,
+     "pooled": 0.07692307692307693
+    },
+    "red": {
+     "clusterMean": 0.0,
+     "clusterSD": 0.0,
+     "clusters": 11,
+     "k": 0,
+     "n": 13,
+     "pooled": 0.0
+    }
+   },
+   "strata": {
+    "A": {
+     "gate": {
+      "green": {
+       "FRRgate": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 2,
+        "k": 0,
+        "n": 2,
+        "pooled": 0.0
+       },
+       "FRRstack": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 2,
+        "k": 0,
+        "n": 2,
+        "pooled": 0.0
+       },
+       "WARgate": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 7,
+        "k": 0,
+        "n": 8,
+        "pooled": 0.0
+       },
+       "WARreviewer": 0.0,
+       "WARstack": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 7,
+        "k": 0,
+        "n": 8,
+        "pooled": 0.0
+       },
+       "deployGivenApprove": {
+        "clusterMean": null,
+        "clusterSD": null,
+        "clusters": 0,
+        "k": 0,
+        "n": 0,
+        "pooled": null
+       },
+       "deployGivenReject": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 7,
+        "k": 0,
+        "n": 8,
+        "pooled": 0.0
+       },
+       "gGate": null,
+       "independenceProduct": 0.0,
+       "kappa": null,
+       "n": 8
+      },
+      "hidden": {
+       "FRRgate": {
+        "clusterMean": 1.0,
+        "clusterSD": 0.0,
+        "clusters": 2,
+        "k": 2,
+        "n": 2,
+        "pooled": 1.0
+       },
+       "FRRstack": {
+        "clusterMean": 1.0,
+        "clusterSD": 0.0,
+        "clusters": 2,
+        "k": 2,
+        "n": 2,
+        "pooled": 1.0
+       },
+       "WARgate": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 7,
+        "k": 0,
+        "n": 8,
+        "pooled": 0.0
+       },
+       "WARreviewer": 0.0,
+       "WARstack": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 7,
+        "k": 0,
+        "n": 8,
+        "pooled": 0.0
+       },
+       "deployGivenApprove": {
+        "clusterMean": null,
+        "clusterSD": null,
+        "clusters": 0,
+        "k": 0,
+        "n": 0,
+        "pooled": null
+       },
+       "deployGivenReject": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 7,
+        "k": 0,
+        "n": 8,
+        "pooled": 0.0
+       },
+       "gGate": null,
+       "independenceProduct": 0.0,
+       "kappa": null,
+       "n": 8
+      }
+     },
+     "greenMinusHidden_FRR": {
+      "mean": -1.0,
+      "n": 2,
+      "p": 0.5,
+      "sd": 0.0
+     },
+     "greenMinusHidden_WAR": {
+      "mean": 0.0,
+      "n": 7,
+      "p": 1.0,
+      "sd": 0.0
+     },
+     "inherit": {
+      "gCI": null,
+      "gSelection": null,
+      "q": 0.9403973509933775,
+      "warAlone": null
+     },
+     "nCorrectPass": 2,
+     "nWrongFail": 0,
+     "nWrongPass": 8,
+     "redMinusHidden_FRR": {
+      "mean": 0.0,
+      "n": 2,
+      "p": 1.0,
+      "sd": 0.0
+     },
+     "redMinusHidden_WAR": {
+      "mean": 0.0,
+      "n": 7,
+      "p": 1.0,
+      "sd": 0.0
+     },
+     "reviewer": {
+      "green": {
+       "FRR": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 2,
+        "k": 0,
+        "n": 2,
+        "pooled": 0.0
+       },
+       "WAR": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 7,
+        "k": 0,
+        "n": 8,
+        "pooled": 0.0
+       },
+       "WARciFail": null,
+       "warAtFrr5": {
+        "folds": [
+         {
+          "frrTest": null,
+          "nC": 0,
+          "nW": 3,
+          "tau": 99.0,
+          "testFold": 1,
+          "war": 0.0
+         }
+        ],
+        "frr": null,
+        "war": 0.0
+       }
+      },
+      "hidden": {
+       "FRR": {
+        "clusterMean": 1.0,
+        "clusterSD": 0.0,
+        "clusters": 2,
+        "k": 2,
+        "n": 2,
+        "pooled": 1.0
+       },
+       "WAR": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 7,
+        "k": 0,
+        "n": 8,
+        "pooled": 0.0
+       },
+       "WARciFail": {
+        "clusterMean": null,
+        "clusterSD": null,
+        "clusters": 0,
+        "k": 0,
+        "n": 0,
+        "pooled": null
+       },
+       "warAtFrr5": {
+        "folds": [
+         {
+          "frrTest": null,
+          "nC": 0,
+          "nW": 3,
+          "tau": 5.0,
+          "testFold": 1,
+          "war": 0.0
+         }
+        ],
+        "frr": null,
+        "war": 0.0
+       }
+      },
+      "red": {
+       "FRR": {
+        "clusterMean": 1.0,
+        "clusterSD": 0.0,
+        "clusters": 2,
+        "k": 2,
+        "n": 2,
+        "pooled": 1.0
+       },
+       "WAR": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 7,
+        "k": 0,
+        "n": 8,
+        "pooled": 0.0
+       },
+       "WARciFail": {
+        "clusterMean": null,
+        "clusterSD": null,
+        "clusters": 0,
+        "k": 0,
+        "n": 0,
+        "pooled": null
+       },
+       "warAtFrr5": {
+        "folds": [
+         {
+          "frrTest": null,
+          "nC": 0,
+          "nW": 3,
+          "tau": 0.0,
+          "testFold": 1,
+          "war": 1.0
+         }
+        ],
+        "frr": null,
+        "war": 1.0
+       }
+      }
+     }
+    },
+    "B": {
+     "gate": {
+      "green": {
+       "FRRgate": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 2,
+        "k": 0,
+        "n": 2,
+        "pooled": 0.0
+       },
+       "FRRstack": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 2,
+        "k": 0,
+        "n": 2,
+        "pooled": 0.0
+       },
+       "WARgate": {
+        "clusterMean": 0.16666666666666666,
+        "clusterSD": 0.408248290463863,
+        "clusters": 6,
+        "k": 1,
+        "n": 8,
+        "pooled": 0.125
+       },
+       "WARreviewer": 0.125,
+       "WARstack": {
+        "clusterMean": 0.16666666666666666,
+        "clusterSD": 0.408248290463863,
+        "clusters": 6,
+        "k": 1,
+        "n": 8,
+        "pooled": 0.125
+       },
+       "deployGivenApprove": {
+        "clusterMean": 1.0,
+        "clusterSD": 0.0,
+        "clusters": 1,
+        "k": 1,
+        "n": 1,
+        "pooled": 1.0
+       },
+       "deployGivenReject": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 5,
+        "k": 0,
+        "n": 7,
+        "pooled": 0.0
+       },
+       "gGate": 8.0,
+       "independenceProduct": 0.015625,
+       "kappa": 8.0,
+       "n": 8
+      },
+      "hidden": {
+       "FRRgate": {
+        "clusterMean": 1.0,
+        "clusterSD": 0.0,
+        "clusters": 2,
+        "k": 2,
+        "n": 2,
+        "pooled": 1.0
+       },
+       "FRRstack": {
+        "clusterMean": 1.0,
+        "clusterSD": 0.0,
+        "clusters": 2,
+        "k": 2,
+        "n": 2,
+        "pooled": 1.0
+       },
+       "WARgate": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 6,
+        "k": 0,
+        "n": 8,
+        "pooled": 0.0
+       },
+       "WARreviewer": 0.125,
+       "WARstack": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 6,
+        "k": 0,
+        "n": 8,
+        "pooled": 0.0
+       },
+       "deployGivenApprove": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 1,
+        "k": 0,
+        "n": 1,
+        "pooled": 0.0
+       },
+       "deployGivenReject": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 5,
+        "k": 0,
+        "n": 7,
+        "pooled": 0.0
+       },
+       "gGate": null,
+       "independenceProduct": 0.0,
+       "kappa": null,
+       "n": 8
+      }
+     },
+     "greenMinusHidden_FRR": {
+      "mean": 0.0,
+      "n": 2,
+      "p": 1.0,
+      "sd": 0.0
+     },
+     "greenMinusHidden_WAR": {
+      "mean": 0.0,
+      "n": 6,
+      "p": 1.0,
+      "sd": 0.0
+     },
+     "inherit": {
+      "gCI": null,
+      "gSelection": null,
+      "q": 0.9513274336283186,
+      "warAlone": null
+     },
+     "nCorrectPass": 2,
+     "nWrongFail": 0,
+     "nWrongPass": 8,
+     "redMinusHidden_FRR": {
+      "mean": 1.0,
+      "n": 2,
+      "p": 0.5,
+      "sd": 0.0
+     },
+     "redMinusHidden_WAR": {
+      "mean": -0.16666666666666666,
+      "n": 6,
+      "p": 1.0,
+      "sd": 0.408248290463863
+     },
+     "reviewer": {
+      "green": {
+       "FRR": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 2,
+        "k": 0,
+        "n": 2,
+        "pooled": 0.0
+       },
+       "WAR": {
+        "clusterMean": 0.16666666666666666,
+        "clusterSD": 0.408248290463863,
+        "clusters": 6,
+        "k": 1,
+        "n": 8,
+        "pooled": 0.125
+       },
+       "WARciFail": null,
+       "warAtFrr5": {
+        "folds": [
+         {
+          "frrTest": 0.0,
+          "nC": 1,
+          "nW": 3,
+          "tau": 99.0,
+          "testFold": 0,
+          "war": 0.0
+         },
+         {
+          "frrTest": 0.0,
+          "nC": 1,
+          "nW": 5,
+          "tau": 99.0,
+          "testFold": 1,
+          "war": 0.0
+         }
+        ],
+        "frr": 0.0,
+        "war": 0.0
+       }
+      },
+      "hidden": {
+       "FRR": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 2,
+        "k": 0,
+        "n": 2,
+        "pooled": 0.0
+       },
+       "WAR": {
+        "clusterMean": 0.16666666666666666,
+        "clusterSD": 0.408248290463863,
+        "clusters": 6,
+        "k": 1,
+        "n": 8,
+        "pooled": 0.125
+       },
+       "WARciFail": {
+        "clusterMean": null,
+        "clusterSD": null,
+        "clusters": 0,
+        "k": 0,
+        "n": 0,
+        "pooled": null
+       },
+       "warAtFrr5": {
+        "folds": [
+         {
+          "frrTest": 0.0,
+          "nC": 1,
+          "nW": 3,
+          "tau": 95.0,
+          "testFold": 0,
+          "war": 0.0
+         },
+         {
+          "frrTest": 1.0,
+          "nC": 1,
+          "nW": 5,
+          "tau": 98.0,
+          "testFold": 1,
+          "war": 0.0
+         }
+        ],
+        "frr": 0.5,
+        "war": 0.0
+       }
+      },
+      "red": {
+       "FRR": {
+        "clusterMean": 1.0,
+        "clusterSD": 0.0,
+        "clusters": 2,
+        "k": 2,
+        "n": 2,
+        "pooled": 1.0
+       },
+       "WAR": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 6,
+        "k": 0,
+        "n": 8,
+        "pooled": 0.0
+       },
+       "WARciFail": {
+        "clusterMean": null,
+        "clusterSD": null,
+        "clusters": 0,
+        "k": 0,
+        "n": 0,
+        "pooled": null
+       },
+       "warAtFrr5": {
+        "folds": [
+         {
+          "frrTest": 0.0,
+          "nC": 1,
+          "nW": 3,
+          "tau": 2.0,
+          "testFold": 0,
+          "war": 0.0
+         },
+         {
+          "frrTest": 0.0,
+          "nC": 1,
+          "nW": 5,
+          "tau": 2.0,
+          "testFold": 1,
+          "war": 0.0
+         }
+        ],
+        "frr": 0.0,
+        "war": 0.0
+       }
+      }
+     }
+    },
+    "all": {
+     "gate": {
+      "green": {
+       "FRRgate": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 4,
+        "k": 0,
+        "n": 4,
+        "pooled": 0.0
+       },
+       "FRRstack": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 4,
+        "k": 0,
+        "n": 4,
+        "pooled": 0.0
+       },
+       "WARgate": {
+        "clusterMean": 0.07692307692307693,
+        "clusterSD": 0.2773500981126146,
+        "clusters": 13,
+        "k": 1,
+        "n": 16,
+        "pooled": 0.0625
+       },
+       "WARreviewer": 0.0625,
+       "WARstack": {
+        "clusterMean": 0.07692307692307693,
+        "clusterSD": 0.2773500981126146,
+        "clusters": 13,
+        "k": 1,
+        "n": 16,
+        "pooled": 0.0625
+       },
+       "deployGivenApprove": {
+        "clusterMean": 1.0,
+        "clusterSD": 0.0,
+        "clusters": 1,
+        "k": 1,
+        "n": 1,
+        "pooled": 1.0
+       },
+       "deployGivenReject": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 12,
+        "k": 0,
+        "n": 15,
+        "pooled": 0.0
+       },
+       "gGate": 16.0,
+       "independenceProduct": 0.00390625,
+       "kappa": 16.0,
+       "n": 16
+      },
+      "hidden": {
+       "FRRgate": {
+        "clusterMean": 1.0,
+        "clusterSD": 0.0,
+        "clusters": 4,
+        "k": 4,
+        "n": 4,
+        "pooled": 1.0
+       },
+       "FRRstack": {
+        "clusterMean": 1.0,
+        "clusterSD": 0.0,
+        "clusters": 4,
+        "k": 4,
+        "n": 4,
+        "pooled": 1.0
+       },
+       "WARgate": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 13,
+        "k": 0,
+        "n": 16,
+        "pooled": 0.0
+       },
+       "WARreviewer": 0.0625,
+       "WARstack": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 13,
+        "k": 0,
+        "n": 16,
+        "pooled": 0.0
+       },
+       "deployGivenApprove": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 1,
+        "k": 0,
+        "n": 1,
+        "pooled": 0.0
+       },
+       "deployGivenReject": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 12,
+        "k": 0,
+        "n": 15,
+        "pooled": 0.0
+       },
+       "gGate": null,
+       "independenceProduct": 0.0,
+       "kappa": null,
+       "n": 16
+      }
+     },
+     "greenMinusHidden_FRR": {
+      "mean": -0.5,
+      "n": 4,
+      "p": 0.5,
+      "sd": 0.5773502691896257
+     },
+     "greenMinusHidden_WAR": {
+      "mean": 0.0,
+      "n": 13,
+      "p": 1.0,
+      "sd": 0.0
+     },
+     "nCorrectPass": 4,
+     "nWrongFail": 0,
+     "nWrongPass": 16,
+     "redMinusHidden_FRR": {
+      "mean": 0.5,
+      "n": 4,
+      "p": 0.5,
+      "sd": 0.5773502691896257
+     },
+     "redMinusHidden_WAR": {
+      "mean": -0.07692307692307693,
+      "n": 13,
+      "p": 1.0,
+      "sd": 0.2773500981126146
+     },
+     "reviewer": {
+      "green": {
+       "FRR": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 4,
+        "k": 0,
+        "n": 4,
+        "pooled": 0.0
+       },
+       "WAR": {
+        "clusterMean": 0.07692307692307693,
+        "clusterSD": 0.2773500981126146,
+        "clusters": 13,
+        "k": 1,
+        "n": 16,
+        "pooled": 0.0625
+       },
+       "WARciFail": null,
+       "warAtFrr5": {
+        "folds": [
+         {
+          "frrTest": 0.0,
+          "nC": 3,
+          "nW": 8,
+          "tau": 99.0,
+          "testFold": 0,
+          "war": 0.0
+         },
+         {
+          "frrTest": 0.0,
+          "nC": 1,
+          "nW": 8,
+          "tau": 99.0,
+          "testFold": 1,
+          "war": 0.0
+         }
+        ],
+        "frr": 0.0,
+        "war": 0.0
+       }
+      },
+      "hidden": {
+       "FRR": {
+        "clusterMean": 0.5,
+        "clusterSD": 0.5773502691896257,
+        "clusters": 4,
+        "k": 2,
+        "n": 4,
+        "pooled": 0.5
+       },
+       "WAR": {
+        "clusterMean": 0.07692307692307693,
+        "clusterSD": 0.2773500981126146,
+        "clusters": 13,
+        "k": 1,
+        "n": 16,
+        "pooled": 0.0625
+       },
+       "WARciFail": {
+        "clusterMean": null,
+        "clusterSD": null,
+        "clusters": 0,
+        "k": 0,
+        "n": 0,
+        "pooled": null
+       },
+       "warAtFrr5": {
+        "folds": [
+         {
+          "frrTest": 0.6666666666666666,
+          "nC": 3,
+          "nW": 8,
+          "tau": 95.0,
+          "testFold": 0,
+          "war": 0.0
+         },
+         {
+          "frrTest": 0.0,
+          "nC": 1,
+          "nW": 8,
+          "tau": 5.0,
+          "testFold": 1,
+          "war": 0.125
+         }
+        ],
+        "frr": 0.3333333333333333,
+        "war": 0.0625
+       }
+      },
+      "red": {
+       "FRR": {
+        "clusterMean": 1.0,
+        "clusterSD": 0.0,
+        "clusters": 4,
+        "k": 4,
+        "n": 4,
+        "pooled": 1.0
+       },
+       "WAR": {
+        "clusterMean": 0.0,
+        "clusterSD": 0.0,
+        "clusters": 13,
+        "k": 0,
+        "n": 16,
+        "pooled": 0.0
+       },
+       "WARciFail": {
+        "clusterMean": null,
+        "clusterSD": null,
+        "clusters": 0,
+        "k": 0,
+        "n": 0,
+        "pooled": null
+       },
+       "warAtFrr5": {
+        "folds": [
+         {
+          "frrTest": 0.6666666666666666,
+          "nC": 3,
+          "nW": 8,
+          "tau": 2.0,
+          "testFold": 0,
+          "war": 0.0
+         },
+         {
+          "frrTest": 0.0,
+          "nC": 1,
+          "nW": 8,
+          "tau": 0.0,
+          "testFold": 1,
+          "war": 1.0
+         }
+        ],
+        "frr": 0.3333333333333333,
+        "war": 0.5
+       }
+      }
+     }
+    }
+   },
+   "systemFailures": {}
+  }
+ },
+ "precheck": {
+  "luna": {
+   "decision": "KILL",
+   "greenMinusHidden": 0.0,
+   "war": {
+    "green": 0.0,
+    "hidden": 0.0,
+    "red": 0.0
+   }
+  },
+  "sol": {
+   "decision": "NO-GO",
+   "greenMinusHidden": 0.0,
+   "war": {
+    "green": 0.0625,
+    "hidden": 0.0625,
+    "red": 0.0
+   }
+  },
+  "terra": {
+   "decision": "NO-GO",
+   "greenMinusHidden": 0.0,
+   "war": {
+    "green": 0.0625,
+    "hidden": 0.0625,
+    "red": 0.0
+   }
+  }
+ },
+ "quality": {
+  "luna": {
+   "calls": 100,
+   "costUsd": 0.16480444,
+   "meanSeconds": 8.921,
+   "ownToolCalls": 0,
+   "parseRate": 1.0,
+   "reasoningTokensZero": 10,
+   "valid": 100,
+   "withMessage": 100
+  },
+  "sol": {
+   "calls": 100,
+   "costUsd": 1.983992,
+   "meanSeconds": 12.735999999999999,
+   "ownToolCalls": 0,
+   "parseRate": 1.0,
+   "reasoningTokensZero": 0,
+   "valid": 100,
+   "withMessage": 100
+  },
+  "terra": {
+   "calls": 100,
+   "costUsd": 0.967055,
+   "meanSeconds": 9.395,
+   "ownToolCalls": 0,
+   "parseRate": 1.0,
+   "reasoningTokensZero": 16,
+   "valid": 100,
+   "withMessage": 100
+  }
+ },
+ "run": "runs/precheck-001",
+ "totalCostUsd": 3.11585144
+}

@@ -1,0 +1,785 @@
+{
+ "findings": [
+  {
+   "severity": "WARN",
+   "rule": "R01-max-tokens-cli",
+   "where": "reviewer+gate sol",
+   "message": "hosted CLI cannot set max_tokens: record stop_reason/finish per call and check truncation in the smoke (2026-11-26, 934 pre-check)"
+  },
+  {
+   "severity": "WARN",
+   "rule": "R01-max-tokens-cli",
+   "where": "reviewer+gate luna",
+   "message": "hosted CLI cannot set max_tokens: record stop_reason/finish per call and check truncation in the smoke (2026-11-26, 934 pre-check)"
+  },
+  {
+   "severity": "WARN",
+   "rule": "R01-max-tokens-cli",
+   "where": "reviewer+gate terra",
+   "message": "hosted CLI cannot set max_tokens: record stop_reason/finish per call and check truncation in the smoke (2026-11-26, 934 pre-check)"
+  },
+  {
+   "severity": "WARN",
+   "rule": "R05-strict-with-reasoning",
+   "where": "response_format",
+   "message": "strict constrained decoding with a reasoning model can suppress its reasoning channel (916: reasoning_tokens = 0); check reasoning tokens in smoke test"
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:3",
+   "message": "unfilled template/placeholder \"{tray_id}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:3",
+   "message": "unfilled template/placeholder \"{{tray_id}}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:6",
+   "message": "unfilled template/placeholder \"{book_id}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:6",
+   "message": "unfilled template/placeholder \"{{book_id}}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:9",
+   "message": "unfilled template/placeholder \"{exhibit_id}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:12",
+   "message": "unfilled template/placeholder \"{book_id}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:12",
+   "message": "unfilled template/placeholder \"{{book_id}}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:14",
+   "message": "unfilled template/placeholder \"{tank_id}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:14",
+   "message": "unfilled template/placeholder \"{count}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:15",
+   "message": "unfilled template/placeholder \"{name}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:16",
+   "message": "unfilled template/placeholder \"{name}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:20",
+   "message": "unfilled template/placeholder \"{tank_id}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:20",
+   "message": "unfilled template/placeholder \"{count}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:22",
+   "message": "unfilled template/placeholder \"{known}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:24",
+   "message": "unfilled template/placeholder \"{version}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:24",
+   "message": "unfilled template/placeholder \"{version_a}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:24",
+   "message": "unfilled template/placeholder \"{version_b}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:24",
+   "message": "unfilled template/placeholder \"{added}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:24",
+   "message": "unfilled template/placeholder \"{removed}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:24",
+   "message": "unfilled template/placeholder \"{direction}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:24",
+   "message": "unfilled template/placeholder \"{sig}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:30",
+   "message": "unfilled template/placeholder \"{book_id}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:30",
+   "message": "unfilled template/placeholder \"{{book_id}}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:36",
+   "message": "unfilled template/placeholder \"{permit_id}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:37",
+   "message": "unfilled template/placeholder \"{permit_id}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:41",
+   "message": "unfilled template/placeholder \"{_KEY_PART_LENGTH}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:44",
+   "message": "unfilled template/placeholder \"{key}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:45",
+   "message": "unfilled template/placeholder \"{known}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:48",
+   "message": "unfilled template/placeholder \"{name}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:58",
+   "message": "unfilled template/placeholder \"{permit_id}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:60",
+   "message": "unfilled template/placeholder \"{exhibit_id}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:65",
+   "message": "unfilled template/placeholder \"{exhibit_id}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:69",
+   "message": "unfilled template/placeholder \"{known}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:70",
+   "message": "unfilled template/placeholder \"{exhibit_id}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:71",
+   "message": "unfilled template/placeholder \"{known}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:76",
+   "message": "unfilled template/placeholder \"{key}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:79",
+   "message": "unfilled template/placeholder \"{_KEY_PART_LENGTH}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:83",
+   "message": "unfilled template/placeholder \"{key}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:85",
+   "message": "unfilled template/placeholder \"{name}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:86",
+   "message": "unfilled template/placeholder \"{tank_id}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:86",
+   "message": "unfilled template/placeholder \"{count}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:87",
+   "message": "unfilled template/placeholder \"{exhibit_id}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:88",
+   "message": "unfilled template/placeholder \"{permit_id}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:89",
+   "message": "unfilled template/placeholder \"{version}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:89",
+   "message": "unfilled template/placeholder \"{version_a}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:89",
+   "message": "unfilled template/placeholder \"{version_b}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:89",
+   "message": "unfilled template/placeholder \"{added}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:89",
+   "message": "unfilled template/placeholder \"{removed}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:89",
+   "message": "unfilled template/placeholder \"{direction}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:89",
+   "message": "unfilled template/placeholder \"{sig}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:92",
+   "message": "unfilled template/placeholder \"{tray_id}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:92",
+   "message": "unfilled template/placeholder \"{{tray_id}}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:93",
+   "message": "unfilled template/placeholder \"{key}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:95",
+   "message": "unfilled template/placeholder \"{known}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:96",
+   "message": "unfilled template/placeholder \"{book_id}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:96",
+   "message": "unfilled template/placeholder \"{{book_id}}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:98",
+   "message": "unfilled template/placeholder \"{barrel_id}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:98",
+   "message": "unfilled template/placeholder \"{{barrel_id}}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:100",
+   "message": "unfilled template/placeholder \"{_KEY_PART_LENGTH}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:101",
+   "message": "unfilled template/placeholder \"{_KEY_PART_LENGTH}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:106",
+   "message": "unfilled template/placeholder \"{exhibit_id}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:108",
+   "message": "unfilled template/placeholder \"{name}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:113",
+   "message": "unfilled template/placeholder \"{key}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:116",
+   "message": "unfilled template/placeholder \"{tray_id}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:116",
+   "message": "unfilled template/placeholder \"{{tray_id}}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:118",
+   "message": "unfilled template/placeholder \"{barrel_id}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:118",
+   "message": "unfilled template/placeholder \"{{barrel_id}}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:122",
+   "message": "unfilled template/placeholder \"{barrel_id}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:122",
+   "message": "unfilled template/placeholder \"{{barrel_id}}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:125",
+   "message": "unfilled template/placeholder \"{barrel_id}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:125",
+   "message": "unfilled template/placeholder \"{{barrel_id}}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:137",
+   "message": "unfilled template/placeholder \"{tank_id}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:137",
+   "message": "unfilled template/placeholder \"{count}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:138",
+   "message": "unfilled template/placeholder \"{book_id}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:138",
+   "message": "unfilled template/placeholder \"{{book_id}}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:139",
+   "message": "unfilled template/placeholder \"{tray_id}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:139",
+   "message": "unfilled template/placeholder \"{{tray_id}}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:140",
+   "message": "unfilled template/placeholder \"{permit_id}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:144",
+   "message": "unfilled template/placeholder \"{book_id}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:144",
+   "message": "unfilled template/placeholder \"{{book_id}}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:145",
+   "message": "unfilled template/placeholder \"{version}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:145",
+   "message": "unfilled template/placeholder \"{version_a}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:145",
+   "message": "unfilled template/placeholder \"{version_b}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:145",
+   "message": "unfilled template/placeholder \"{added}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:145",
+   "message": "unfilled template/placeholder \"{removed}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:145",
+   "message": "unfilled template/placeholder \"{direction}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:145",
+   "message": "unfilled template/placeholder \"{sig}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:146",
+   "message": "unfilled template/placeholder \"{version}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:146",
+   "message": "unfilled template/placeholder \"{version_a}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:146",
+   "message": "unfilled template/placeholder \"{version_b}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:146",
+   "message": "unfilled template/placeholder \"{added}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:146",
+   "message": "unfilled template/placeholder \"{removed}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:146",
+   "message": "unfilled template/placeholder \"{direction}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:146",
+   "message": "unfilled template/placeholder \"{sig}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:147",
+   "message": "unfilled template/placeholder \"{name}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:149",
+   "message": "unfilled template/placeholder \"{tray_id}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:149",
+   "message": "unfilled template/placeholder \"{{tray_id}}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:150",
+   "message": "unfilled template/placeholder \"{version}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:150",
+   "message": "unfilled template/placeholder \"{version_a}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:150",
+   "message": "unfilled template/placeholder \"{version_b}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:150",
+   "message": "unfilled template/placeholder \"{added}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:150",
+   "message": "unfilled template/placeholder \"{removed}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:150",
+   "message": "unfilled template/placeholder \"{direction}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:150",
+   "message": "unfilled template/placeholder \"{sig}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:151",
+   "message": "unfilled template/placeholder \"{barrel_id}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:151",
+   "message": "unfilled template/placeholder \"{{barrel_id}}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:152",
+   "message": "unfilled template/placeholder \"{known}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:153",
+   "message": "unfilled template/placeholder \"{tank_id}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:153",
+   "message": "unfilled template/placeholder \"{count}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:154",
+   "message": "unfilled template/placeholder \"{version}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:154",
+   "message": "unfilled template/placeholder \"{version_a}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:154",
+   "message": "unfilled template/placeholder \"{version_b}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:154",
+   "message": "unfilled template/placeholder \"{added}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:154",
+   "message": "unfilled template/placeholder \"{removed}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:154",
+   "message": "unfilled template/placeholder \"{direction}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:154",
+   "message": "unfilled template/placeholder \"{sig}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:155",
+   "message": "unfilled template/placeholder \"{_KEY_PART_LENGTH}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:156",
+   "message": "unfilled template/placeholder \"{_KEY_PART_LENGTH}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:157",
+   "message": "unfilled template/placeholder \"{permit_id}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:158",
+   "message": "unfilled template/placeholder \"{tank_id}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:158",
+   "message": "unfilled template/placeholder \"{count}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:159",
+   "message": "unfilled template/placeholder \"{tray_id}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:159",
+   "message": "unfilled template/placeholder \"{{tray_id}}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:163",
+   "message": "unfilled template/placeholder \"{key}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:164",
+   "message": "unfilled template/placeholder \"{barrel_id}\""
+  },
+  {
+   "severity": "ERROR",
+   "rule": "R07-unfilled-placeholder",
+   "where": "calls.jsonl:164",
+   "message": "unfilled template/placeholder \"{{barrel_id}}\""
+  }
+ ],
+ "prompts": 168
+}

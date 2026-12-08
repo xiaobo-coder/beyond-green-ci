@@ -1,0 +1,24 @@
+{
+ "runId": "precheck-002",
+ "plan": "PLAN-002.md",
+ "conds": [
+  "A",
+  "B",
+  "C"
+ ],
+ "models": {
+  "sol": [
+   "openai.gpt-6.1-sol",
+   "high"
+  ],
+  "luna": [
+   "openai.gpt-5.6-luna",
+   "high"
+  ]
+ },
+ "items": 28,
+ "capUsd": 20.0,
+ "fake": false,
+ "sums002": "88197e8733c4b756627c572a66b914423d1bcb8fea9857a7912a19d41f21e3cf",
+ "startedAt": "2026-12-06 17:54:19"
+}

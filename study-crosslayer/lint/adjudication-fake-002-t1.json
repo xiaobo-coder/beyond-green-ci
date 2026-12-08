@@ -1,0 +1,8 @@
+{
+ "falsePositive": 126,
+ "acceptedByDesign": 0,
+ "acceptedWarn": 4,
+ "blocking": [],
+ "nFindings": 130,
+ "nBlocking": 0
+}

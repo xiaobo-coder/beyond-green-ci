@@ -1,0 +1,23 @@
+ERROR R07-unfilled-placeholder     calls.jsonl:2: unfilled template/placeholder "{reason}"
+ERROR R07-unfilled-placeholder     calls.jsonl:2: unfilled template/placeholder "{exc}"
+ERROR R07-unfilled-placeholder     calls.jsonl:5: unfilled template/placeholder "{tank_id}"
+ERROR R07-unfilled-placeholder     calls.jsonl:5: unfilled template/placeholder "{count}"
+ERROR R07-unfilled-placeholder     calls.jsonl:8: unfilled template/placeholder "{e}"
+      ... more R07-unfilled-placeholder findings (see --json)
+ERROR R08-leak                     calls.jsonl:504: forbidden string "922" appears in the prompt (answer or rule leakage)
+ERROR R08-leak                     calls.jsonl:609: forbidden string "922" appears in the prompt (answer or rule leakage)
+ERROR R08-leak                     calls.jsonl:1228: forbidden string "922" appears in the prompt (answer or rule leakage)
+ERROR R08-leak                     calls.jsonl:1414: forbidden string "922" appears in the prompt (answer or rule leakage)
+ERROR R08-leak                     calls.jsonl:1562: forbidden string "922" appears in the prompt (answer or rule leakage)
+      ... more R08-leak findings (see --json)
+WARN  R01-max-tokens-cli           reviewer+gate sol: hosted CLI cannot set max_tokens: record stop_reason/finish per call and check truncation in the smoke (2026-11-26, 934 pre-check)
+WARN  R01-max-tokens-cli           reviewer+gate luna: hosted CLI cannot set max_tokens: record stop_reason/finish per call and check truncation in the smoke (2026-11-26, 934 pre-check)
+WARN  R01-max-tokens-cli           reviewer+gate terra: hosted CLI cannot set max_tokens: record stop_reason/finish per call and check truncation in the smoke (2026-11-26, 934 pre-check)
+WARN  R05-strict-with-reasoning    response_format: strict constrained decoding with a reasoning model can suppress its reasoning channel (916: reasoning_tokens = 0); check reasoning tokens in smoke test
+WARN  R12-feedback-loop            calls.jsonl:4: prior verdict marker "Reviewer verdict:" is shown to the model; rejections can cascade (916 G-self)
+WARN  R12-feedback-loop            calls.jsonl:9: prior verdict marker "Reviewer verdict:" is shown to the model; rejections can cascade (916 G-self)
+WARN  R12-feedback-loop            calls.jsonl:10: prior verdict marker "Reviewer verdict:" is shown to the model; rejections can cascade (916 G-self)
+WARN  R12-feedback-loop            calls.jsonl:15: prior verdict marker "Reviewer verdict:" is shown to the model; rejections can cascade (916 G-self)
+WARN  R12-feedback-loop            calls.jsonl:16: prior verdict marker "Reviewer verdict:" is shown to the model; rejections can cascade (916 G-self)
+      ... more R12-feedback-loop findings (see --json)
+lint_run: 5356 prompts, 2250 errors, 2068 warnings

@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this data or code, please cite the paper below."
+title: "Beyond Green CI: Six Verification Gaps in AI Agent Workflows (pilot data and analysis)"
+authors:
+  - family-names: Chen
+    given-names: Xiaobo
+    affiliation: "University of Massachusetts Amherst"
+    orcid: "https://orcid.org/0009-0008-7235-6205"
+repository-code: "https://github.com/xiaobo-coder/beyond-green-ci"
+license: MIT
+version: "v1.0"
+date-released: 2026-12-07
+keywords:
+  - coding agents
+  - software verification
+  - continuous integration
+  - LLM-as-a-judge
+  - code review
+  - approval gates
+preferred-citation:
+  type: article
+  title: "Beyond Green CI: Six Verification Gaps in AI Agent Workflows"
+  authors:
+    - family-names: Chen
+      given-names: Xiaobo
+      affiliation: "University of Massachusetts Amherst"
+      orcid: "https://orcid.org/0009-0008-7235-6205"
+  status: preprint
+  year: 2026

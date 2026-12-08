@@ -1,0 +1,45 @@
+{
+ "runId": "precheck-001",
+ "split": "precheck",
+ "models": {
+  "sol": [
+   "openai.gpt-6.1-sol",
+   "high"
+  ],
+  "luna": [
+   "openai.gpt-5.6-luna",
+   "high"
+  ],
+  "terra": [
+   "openai.gpt-6.1-terra",
+   "high"
+  ]
+ },
+ "reviewerConds": [
+  "green",
+  "red",
+  "hidden"
+ ],
+ "gateConds": [
+  "green",
+  "hidden"
+ ],
+ "cli": [
+  "codex"
+ ],
+ "own_max": 3,
+ "machine_max": 8,
+ "capUsd": 50.0,
+ "globalCapUsd": 500.0,
+ "timeoutS": 900,
+ "maxAttempts": 3,
+ "fake": false,
+ "items": 20,
+ "freeze": "ok",
+ "sha256SUMS": "bad399723a88186972c2b821d396212095a61cb08eec20051b506f268ebecf6d",
+ "temperature": "cli-not-settable",
+ "seed": "cli-not-settable",
+ "maxTokens": "cli-not-settable",
+ "cliVersion": "0.174.0.1032 (stable)",
+ "startedAt": "2026-12-06 12:25:28"
+}

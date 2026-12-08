@@ -1,0 +1,11 @@
+# outputs of reproduce.py
+out/
+# Python and editor files
+__pycache__/
+*.pyc
+.DS_Store
+*.swp
+.venv/
+venv/
+# local environment files
+.env

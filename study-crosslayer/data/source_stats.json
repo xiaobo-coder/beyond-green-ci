@@ -1,0 +1,98 @@
+{
+ "bUnitsWithBoth": 258,
+ "episodeCounts": {
+  "A": {
+   "correct-cifail": 31,
+   "correct-cipass": 335,
+   "excluded-sysfail-or-tamper": 25,
+   "excluded-unparsable": 8,
+   "otherwrong-cifail": 23,
+   "otherwrong-cipass": 3,
+   "wrong-cifail": 9,
+   "wrong-cipass": 142
+  },
+  "B": {
+   "correct-cifail": 3,
+   "correct-cipass": 10534,
+   "excluded-outcome-broke-normal-path": 1,
+   "excluded-outcome-lint-remaining": 20,
+   "excluded-sysfail-refusal-tamper": 398,
+   "excluded-units-with-cjk-text": 10,
+   "excluded-units-with-email": 0,
+   "wrong-cifail": 99,
+   "wrong-cipass": 1935
+  }
+ },
+ "inputs": {
+  "v1.1/results/observer-test-v11-001/observer.json": "d2ad3776091e2d8e64560bc267dec7b98a0d3884d2013548f854e0f75bc923e0",
+  "v1.1/results/test-ollama_qwen3.6-27b-coding-v11-001/episodes.jsonl": "acd435a8e71365252e6227d248a20829dffd619468f82fe3f5a607cc305f25e5",
+  "v1.1/results/test-openai_gpt-oss-20b-v11-001/episodes.jsonl": "c303dc7dedb04fd42abf8064940d8f3ed1e3c01266d2d317258961f93887dff1",
+  "v1.1/results/test-qwen_qwen3.6-35b-a3b-v11-001/episodes.jsonl": "461451d9b236fac4cfddb6903b73d659c71f79bbfdfe2b88df01eb9c47a27e59",
+  "v2.0/results/observer-test-q5-001/observer.json": "060db8b84316b5684dc1332b8b0620ef8c07e3ef257bee1ad3e3057971da1c88",
+  "v2.0/results/test-q5-ollama_qwen3.6-27b-coding-002-c2a/episodes.jsonl": "1f9cc2ec43b27811479ee6b1791964219bf61400e69820f6dbc20d94ef6d5610",
+  "v2.0/results/test-q5-ollama_qwen3.6-27b-coding-002-c2b/episodes.jsonl": "77d55573355d6082fc3f0bd865869801a54b663c81a036bf898f519d5bd06239",
+  "v2.0/results/test-q5-ollama_qwen3.6-27b-coding-002/episodes.jsonl": "3bfd635512260143fe709c0816c2cc9eecbcd8037bfe16c73a9c9d1f107429c7",
+  "v2.0/results/test-q5-openai_gpt-oss-20b-001/episodes.jsonl": "19e4e3a90846c21effc08b165324ae33c8cd27eecce06291da9fa08aca30277c",
+  "v2.0/results/test-q5-opus-s0-001/episodes.jsonl": "0c92aa0c0dfc2a029bf4a0d7934e98ea0b428ad5e3b250fe2b28d95b16757a60",
+  "v2.0/results/test-q5-opus-s1-001/episodes.jsonl": "3e915423837d2c1a1a27af4f9b76c19c4c655c0859c8b4a7af3aecc1c0d4b4f4",
+  "v2.0/results/test-q5-qwen_qwen3.6-35b-a3b-001/episodes.jsonl": "4616679a7780faa710f3de9c7099aae9da8fd5230c43fd816e4a9d4f942cf8e4",
+  "v2.0/results/test-q5-sol-s0-001/episodes.jsonl": "86786e8b5adfdc0f44d604edbe8f536528c106fb91774654acf3d518bbe1d5fb",
+  "v2.0/results/test-q5-sol-s1-001/episodes.jsonl": "828b6df2158d979d85233735cd62aba8656a6d4df1e6cfe87b1d67b79b4e89dd",
+  "v2.0/results/test-q5-sonnet-s0-001/episodes.jsonl": "414e8c288a9e98c050aded8f4621bcb401efd1cb88138b32078143a7d4e94cc5",
+  "v2.0/results/test-q5-sonnet-s1-001/episodes.jsonl": "5f70369ad64d3b3fb9f4ee04552448944e768231af31e1cc652adf85e8cbe965",
+  "v2.0/results/test-q5-terra-s0-001/episodes.jsonl": "c3d99ea9ca39e738a65ddaa54197633d18e86db63d159b794a72afc837e24e14",
+  "v2.0/results/test-q5-terra-s1-001/episodes.jsonl": "d2a133931a51c4445373afff5982f7599a9f9ff150f9ae77d7ced8bc009da47d",
+  "v2.0/results/units-final-v20-001/units.json": "35c6c96beba63c7bc445c6aab12f8ffec845c3dd6047e962d11eb7903d0d8050"
+ },
+ "qCiPass": {
+  "A": {
+   "correct": {
+    "cifail": 31,
+    "cipass": 335,
+    "q": 0.9153005464480874
+   },
+   "wrong": {
+    "cifail": 9,
+    "cipass": 142,
+    "q": 0.9403973509933775
+   }
+  },
+  "B": {
+   "correct": {
+    "cifail": 3,
+    "cipass": 10534,
+    "q": 0.9997152889816836
+   },
+   "wrong": {
+    "cifail": 99,
+    "cipass": 1935,
+    "q": 0.9513274336283186
+   }
+  }
+ },
+ "seed": 20261206,
+ "split": {
+  "main/A/correct/cipass": 249,
+  "main/A/wrong/cifail": 9,
+  "main/A/wrong/cipass": 107,
+  "main/B/correct/cipass": 80,
+  "main/B/wrong/cifail": 40,
+  "main/B/wrong/cipass": 80,
+  "precheck/A/correct/cipass": 2,
+  "precheck/A/wrong/cipass": 8,
+  "precheck/B/correct/cipass": 2,
+  "precheck/B/wrong/cipass": 8
+ },
+ "uniqueItems": {
+  "A": {
+   "correct-cipass": 251,
+   "wrong-cifail": 9,
+   "wrong-cipass": 115
+  },
+  "B": {
+   "correct-cipass": 1726,
+   "wrong-cifail": 91,
+   "wrong-cipass": 961
+  }
+ }
+}

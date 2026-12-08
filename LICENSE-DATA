@@ -1,0 +1,15 @@
+The data and documentation in this repository (everything except source code) are licensed under the
+Creative Commons Attribution 4.0 International License (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/legalcode
+This covers our plans, labels and annotations, prompts, analysis outputs and macro files, and the saved model outputs
+in the call logs.
+
+Source code (*.py, *.mjs, *.zsh) is licensed under the MIT License (LICENSE).
+
+Exceptions:
+- Third-party code is not redistributed. The standard-library, PyPI and GitHub functions used by the source study
+  (Chen, Mo and He, "Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug", arXiv:2612.02421,
+  https://github.com/xiaobo-coder/green-ci-swallowed-errors) keep their own licences. This repository contains only
+  references to them (repository, commit or version, file path) and SHA-256 hashes (WITHHELD-SHA256SUMS).
+- The synthetic task modules of the source study's Experiment 1b (stratum A items in study-crosslayer/data/items.jsonl)
+  were written by the authors of that study and are shared under the same terms as that study's repository
+  (code: MIT; data: CC BY 4.0).
